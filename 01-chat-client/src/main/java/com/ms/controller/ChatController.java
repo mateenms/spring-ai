@@ -4,6 +4,8 @@ package com.ms.controller;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.ai.chat.client.ChatClient;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
@@ -26,11 +28,16 @@ public class ChatController {
     }
 
     @GetMapping("/chat")
-    public String chat(@RequestParam("message") String message){
-
+    public ResponseEntity<String> chat(@RequestParam("message") String message) {
         log.info("Chat request: {}", message);
-        String response = chatClient.prompt(message).call().content();
-        log.info("Chat response: {}", response);
-        return response;
+        try {
+            String response = chatClient.prompt(message).call().content();
+            log.info("Chat response: {}", response);
+            return ResponseEntity.ok(response);
+        } catch (RuntimeException e) {
+            log.error("OpenAI call failed", e);
+            return ResponseEntity.status(HttpStatus.SERVICE_UNAVAILABLE)
+                    .body("OpenAI is not available. Check your API key and internet connection.");
+        }
     }
 }

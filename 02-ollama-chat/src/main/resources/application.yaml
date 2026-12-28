@@ -1,0 +1,19 @@
+spring:
+  main:
+    banner-mode: off
+  output:
+    ansi:
+      enabled: always
+  application:
+    name: spring-ai-02-ollama-chat
+  ai:
+    retry:
+      max-attempts: 2
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        model: llama3.2
+
+logging:
+  pattern:
+    console: "%clr([%d{yyyy-MM-dd HH:mm:ss}]){magenta} %clr([%-5level]) %clr(%logger{0}){yellow} %clr(-){blue} %clr(%msg%n){cyan}"

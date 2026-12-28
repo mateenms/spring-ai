@@ -7,6 +7,8 @@ spring:
   application:
     name: spring-ai-01
   ai:
+    retry:
+      max-attempts: 2
     openai:
       api-key: ${OPEN_API_KEY}
 

@@ -6,28 +6,18 @@
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
 		<version>4.2.1</version>
-		<relativePath/> <!-- lookup parent from repository -->
+		<relativePath/>
 	</parent>
 	<groupId>com.example</groupId>
 	<artifactId>spring-ai-01</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>spring-ai-01</name>
 	<description>spring-ai-01</description>
-	<url/>
-	<licenses>
-		<license/>
-	</licenses>
 	<developers>
 		<developer>
 			<name>Mohammad Mateen</name>
 		</developer>
 	</developers>
-	<scm>
-		<connection/>
-		<developerConnection/>
-		<tag/>
-		<url/>
-	</scm>
 	<properties>
 		<java.version>17</java.version>
 		<spring-ai.version>2.1.1</spring-ai.version>
