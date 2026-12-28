@@ -7,7 +7,7 @@ import org.springframework.boot.test.context.SpringBootTest;
  * @author Mohammad Mateen
  */
 @SpringBootTest
-class SpringAi01ApplicationTests {
+class OpenAiApplicationTests {
 
 	@Test
 	void contextLoads() {

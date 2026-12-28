@@ -5,7 +5,7 @@ spring:
     ansi:
       enabled: always
   application:
-    name: spring-ai-01
+    name: spring-ai-01-openai-chat
   ai:
     retry:
       max-attempts: 2

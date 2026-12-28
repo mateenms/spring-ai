@@ -7,10 +7,10 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
  * @author Mohammad Mateen
  */
 @SpringBootApplication
-public class SpringAi01Application {
+public class OpenAiApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(SpringAi01Application.class, args);
+		SpringApplication.run(OpenAiApplication.class, args);
 	}
 
 }

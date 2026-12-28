@@ -9,10 +9,10 @@
 		<relativePath/>
 	</parent>
 	<groupId>com.example</groupId>
-	<artifactId>spring-ai-01</artifactId>
+	<artifactId>spring-ai-01-openai-chat</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>spring-ai-01</name>
-	<description>spring-ai-01</description>
+	<name>spring-ai-01-openai-chat</name>
+	<description>spring-ai-01-openai-chat</description>
 	<developers>
 		<developer>
 			<name>Mohammad Mateen</name>
