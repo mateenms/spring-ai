@@ -1,0 +1,15 @@
+spring:
+  main:
+    banner-mode: off
+  output:
+    ansi:
+      enabled: always
+  application:
+    name: spring-ai-01
+  ai:
+    openai:
+      api-key: ${OPEN_API_KEY}
+
+logging:
+  pattern:
+    console: "%clr([%d{yyyy-MM-dd HH:mm:ss}]){magenta} %clr([%-5level]) %clr(%logger{0}){yellow} %clr(-){blue} %clr(%msg%n){cyan}"
